@@ -1,0 +1,56 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+
+# IDEs
+/.idea/
+/*.iml
+/.vscode/
+/*.swp
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.jpi
+
+# Logs
+*.log
+
+# SO / Editor
+.DS_Store
+Thumbs.db
+
+# Imágenes (ignorar todas)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.svg
+*.webp
+
+# Binarios genéricos
+*.exe
+*.bin
+*.dat
+*.out
+*.o
+*.so
+*.dll
+
+# Otros formatos pesados
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.iso
